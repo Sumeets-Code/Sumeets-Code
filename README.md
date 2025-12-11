@@ -15,20 +15,7 @@ I enjoy turning ideas into efficient and scalable applications that boost produc
 - ⚡ Fun fact: I break code so I can fix it better 😄
 
 ## 🌐 Connect With Me  
-<p align="left">
-<a href="https://www.linkedin.com/in/sumeet-bhagat-2b4098251" target="_blank">
-  <img src="https://skillicons.dev/icons?i=linkedin" height="40" />
-</a>
-&nbsp;&nbsp;
-<a href="mailto:sumeetbhagat1811@gmail.com" target="_blank">
-  <img src="https://skillicons.dev/icons?i=gmail" height="40" />
-</a>
-&nbsp;&nbsp;
-<a href="https://x.com/Sumeet_Bhagat_" target="_blank">
-  <img src="https://skillicons.dev/icons?i=twitter" height="40" />
-</a>
-</p>
-
+[![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:sumeetbhagat1811@gmail.com) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/sumeet-bhagat-2b4098251/) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/Sumeet_Bhagat_) 
 ---
 
 ⭐ *If you like my work, feel free to star my repositories!*  
